@@ -151,3 +151,52 @@ main {
 .book-card h3 {
   font-size: 1.05rem;
 }
+.shelf-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.shelf-header p {
+  color: var(--accent-tan);
+  font-weight: 600;
+}
+
+.empty-state {
+  background-color: var(--bg-card);
+  border: 1px solid var(--accent-brown);
+  border-radius: 10px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.empty-state p {
+  margin-bottom: 1rem;
+  color: var(--accent-tan);
+}
+
+.book-author {
+  color: var(--accent-tan);
+  font-size: 0.9rem;
+  margin: 0.25rem 0 0.75rem;
+}
+
+.btn-remove {
+  width: 100%;
+  background-color: transparent;
+  color: var(--text-cream);
+  border: 1px solid var(--accent-tan);
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-remove:hover {
+  background-color: var(--accent-brown);
+}
+
+/* === SHAMIR === */
