@@ -32,7 +32,7 @@ Book discovery and Bookshelf - Users can browse books by category, view book det
 - Homepage: Displays the website introduction and featured content.
 - App page: Shows the Book Library where users can search, browse books by category and view book details.
 - My Bookshelf: Shows saved books into different status to All, Continue Reading, Want to Read, and Finished.
-- Explore Books: Shows explore featured books on the website and discover books recommended by popularity. 
+- Explore All Books: Shows explore featured books on the website and discover books recommended by popularity. 
 
 ## Team
 <!-- Name – role. Example: Juan Dela Cruz – Developer -->
