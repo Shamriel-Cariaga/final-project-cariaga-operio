@@ -198,5 +198,36 @@ main {
 .btn-remove:hover {
   background-color: var(--accent-brown);
 }
+.status-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.tab-btn {
+  background-color: var(--bg-card);
+  color: var(--text-cream);
+  border: 1px solid var(--accent-brown);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tab-btn.active {
+  background-color: var(--accent-brown);
+  border-color: var(--accent-tan);
+}
+
+.status-select {
+  width: 100%;
+  background-color: var(--bg-main);
+  color: var(--text-cream);
+  border: 1px solid var(--accent-tan);
+  padding: 0.45rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
 
 /* === SHAMIR === */
