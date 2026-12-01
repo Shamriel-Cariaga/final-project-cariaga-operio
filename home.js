@@ -4,6 +4,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const featuredBooks = booksData.filter((book) => book.isFeatured);
 
+  if (featuredBooks.length === 0) {
+    featuredGrid.innerHTML = `<p class="empty-state">No featured books available right now.</p>`;
+    return;
+  }
+
   featuredGrid.innerHTML = featuredBooks
     .map(
       (book) => `
