@@ -222,7 +222,7 @@ main {
 
 .status-select {
   width: 100%;
-  background-color: var(--bg-dark);
+  background-color: var(--bg-main);
   color: var(--text-cream);
   border: 1px solid var(--accent-tan);
   padding: 0.45rem;
