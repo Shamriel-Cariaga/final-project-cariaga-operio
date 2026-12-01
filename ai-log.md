@@ -41,10 +41,19 @@ EXAMPLE:
 Minimum of 5 meaningful AI logs.
 -->
 
-## Entry 1: [Date]
-- **User story:**
-- **What I asked:**
-- **What the AI suggested:**
-- **What I changed or rejected, and why:**
-- **How I tested it:**
-- **What I learned:**
+//Shamir
+## Entry 1: December 1, 2026
+- **User story:** US1.1-US4.4 - Creating User Stories
+- **What I asked:**  I asked the AI to help create a proper user stories given acceptance criteria by my team for our BookVerse website.
+- **What the AI suggested:** The AI suggested user stories using the format "As a [type of user], I want to [do something] so that [I get this benefit]" and using simple words.
+- **What I changed or rejected, and why:**  I revised some user stories to make them clearer and more specific to the features of our website.
+- **How I tested it:** I reviewed each user story to check if it describes one action and it's based on feature.
+- **What I learned:** I learned how to write user stories that explain what users want to do and why they need that feature.
+
+## Entry 2: December 1, 2026
+- **User story:**  US1.1-US4.4 - Creating Acceptance Criteria
+- **What I asked:**  I asked the AI to help add acceptance criteria for each user story that has only 1 acceptance criteria.
+- **What the AI suggested:** The AI suggested using the Given-When-Then format and creating criteria based on feature and user story.
+- **What I changed or rejected, and why:**  I rejected or revised some suggestions because they repeated existing criteria or did not match.
+- **How I tested it:** I reviewed each acceptance criteria to check if theres no repeated existing criteria and matched by the user story and feature.
+- **What I learned:** I learned how to make acceptance criteria specific and easy to understand.
