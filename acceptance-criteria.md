@@ -37,16 +37,16 @@ US3.1: As a reader, I want to view a selected book's details so that I can learn
 
 US3.2: As a reader, I want to close the book details view so that I can return to the book list.
     - AC3.2.1: Given the book details view is open, when the user clicks the "Close" button, then the details view closes and returns the user to the book list.
-    - Given the user has opened a book's details from a filtered or searched book list, when the user closes the details view, then the previously applied search or category filter remains active.
+    - AC3.2.2: Given the user has opened a book's details from a filtered or searched book list, when the user closes the details view, then the previously applied search or category filter remains active.
 
 
 ### Feature: My Bookshelf
 US4.1: As a reader, I want to save a book under a reading status so that I can organize the books I want to read, am currently reading, or have finished.
-    - AC4.1.1: Given a book's details view is open, when the user clicks "Continue Reading", "Want to Read", or "Finished", then the book is saved to My Bookshelf under that status and a confirmation message shows.
+    - AC4.1.1: Given a book's details view is open, when the user clicks "Currently Reading", "Want to Read", or "Finished", then the book is saved to My Bookshelf under that status and a confirmation message shows.
     - AC4.1.2: Given a book is already saved under a reading status, when the user selects the same reading status again, then the book remains saved under that status without creating a duplicate.
 
 US4.2: As a reader, I want to view my saved books by reading status so that I can easily keep track of my reading list.
-    - AC4.2.1: Given the user opens My Bookshelf, when the user clicks "All", "Continue Reading", "Want to Read", or "Finished", then only books saved under that reading status show.
+    - AC4.2.1: Given the user opens My Bookshelf, when the user clicks "All", "Currently Reading", "Want to Read", or "Finished", then only books saved under that reading status show.
     - AC4.2.2: Given zero books are saved under the chosen reading status (or the bookshelf is empty), when My Bookshelf shows that section, then "Your bookshelf is currently empty" shows along with a clickable link to the Book Library.
 
 US4.3: As a reader, I want to change a saved book's reading status so that I can keep my bookshelf updated as I make progress.
