@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookVerse | Book Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="index.html" class="logo">BookVerse</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="app.html" class="active">Book Library</a></li>
+        <li><a href="bookshelf.html">My Bookshelf</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="library-main">
+    <section class="library-heading">
+      <h1>Book Library</h1>
+      <p>Explore books and find your next read.</p>
+    </section>
+
+    <section class="library-controls" aria-label="Book search and filters">
+      <label for="book-search">Search by title</label>
+      <input id="book-search" type="search" placeholder="Enter a book title..." autocomplete="off">
+
+      <label for="category-filter">Filter by category</label>
+      <select id="category-filter">
+        <option value="All">All Categories</option>
+        <option value="Education">Education</option>
+        <option value="Fantasy">Fantasy</option>
+        <option value="Fiction">Fiction</option>
+        <option value="Horror">Horror</option>
+        <option value="Mystery">Mystery</option>
+        <option value="Romance">Romance</option>
+        <option value="Self-Development">Self-Development</option>
+        <option value="Technology">Technology</option>
+      </select>
+    </section>
+
+    <p id="library-result-count" class="library-result-count" aria-live="polite"></p>
+    <section id="library-books-grid" class="books-grid" aria-label="Available books"></section>
+    <p id="library-empty-message" class="empty-state" hidden>No matching books found.</p>
+  </main>
+
+  <div id="book-details-modal" class="book-modal" hidden>
+    <section class="book-modal-content" role="dialog" aria-modal="true" aria-labelledby="details-title">
+      <button type="button" id="close-details" class="details-close" aria-label="Close book details">Close</button>
+      <div id="book-details-content"></div>
+      <div class="details-save-section">
+        <h3>Save to My Bookshelf</h3>
+        <div class="details-status-buttons">
+          <button type="button" class="details-status-btn" data-save-status="Want to Read">Want to Read</button>
+          <button type="button" class="details-status-btn" data-save-status="Currently Reading">Currently Reading</button>
+          <button type="button" class="details-status-btn" data-save-status="Finished">Finished</button>
+        </div>
+        <p id="save-confirmation" class="save-confirmation" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+  
+  <script src="script.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
