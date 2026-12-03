@@ -38,12 +38,15 @@ US3.2: As a reader, I want to close the book details view so that I can return t
 US4.1: As a reader, I want to save a book under a reading status so that I can organize the books I want to read, am currently reading, or have finished.
     - AC4.1.1: Given a book's details view is open, when the user clicks "Currently Reading", "Want to Read", or "Finished", then the book is saved to My Bookshelf under that status and a confirmation message shows.
     - AC4.1.2: Given a book is already saved under a reading status, when the user selects the same reading status again, then the book remains saved under that status without creating a duplicate.
+
 US4.2: As a reader, I want to view my saved books by reading status so that I can easily keep track of my reading list.
     - AC4.2.1: Given the user opens My Bookshelf, when the user clicks "All", "Currently Reading", "Want to Read", or "Finished", then only books saved under that reading status show.
     - AC4.2.2: Given zero books are saved under the chosen reading status (or the bookshelf is empty), when My Bookshelf shows that section, then "Your bookshelf is currently empty" shows along with a clickable link to the Book Library.
+
 US4.3: As a reader, I want to change a saved book's reading status so that I can keep my bookshelf updated as I make progress.
     - AC4.3.1: Given a book is already saved on My Bookshelf, when the user picks a different reading status for that book, then the book moves to the new status and is removed from its old status without making duplicates.
     - AC4.3.2: Given a book's reading status is changed, when the user selects the "All" tab, then the book appears in the list with its updated reading status.
+    
 US4.4: As a reader, I want to remove a saved book from my bookshelf so that I can manage my reading list and remove books I no longer want to keep.
     - AC4.4.1: Given a book is shown on My Bookshelf, when the user clicks the "Remove" button for that book, then the book is deleted from My Bookshelf and disappears from the list right away.
     - AC4.4.2: Given the user removes the last book under a reading status, when the book is removed, then the "Your bookshelf is currently empty" message appears along with a link to the Book Library.
