@@ -241,8 +241,6 @@ const booksData = [
     bookStatus: "Finished",
     summary: "Stephen Hawking introduces important ideas about the universe, including black holes, space, time, and the origin of the cosmos in a way general readers can explore."
   },
-
-  // TECHNOLOGY (3 BOOKS)
   {
     id: 20,
     title: "Clean Code",
