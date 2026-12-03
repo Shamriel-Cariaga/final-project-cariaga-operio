@@ -160,7 +160,7 @@ const booksData = [
     author: "Mary Shelley",
     category: "Horror",
     year: 1818,
-    cover: "images/frankenstein.jpg",
+    cover: "images/Frankenstein.jpg",
     isFeatured: true,
     bookStatus: "Finished",
     summary: "Victor Frankenstein creates a living creature through a scientific experiment. However, his creation faces rejection and loneliness, leading to tragic consequences."
