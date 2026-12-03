@@ -16,19 +16,6 @@ const booksData = [
   },
   {
     id: 2,
-<<<<<<< HEAD
-    title: "Frankenstein",
-    author: "Mary Shelley",
-    category: "Sci-Fi & Horror",
-    year: 1818,
-    cover: "images/Frankenstein.jpg",
-    isFeatured: true,
-    summary: "A young scientist creates a sapient creature in an unorthodox experiment, leading to tragic consequences."
-  },
-  {
-    id: 3,
-=======
->>>>>>> 73be762 (Adding more books, book details and booke covers)
     title: "The Little Prince",
     author: "Antoine de Saint-Exupéry",
     category: "Fiction",
@@ -51,19 +38,11 @@ const booksData = [
   },
   {
     id: 4,
-<<<<<<< HEAD
-    title: "The Hobbit",
-    author: "J.R.R. Tolkien",
-    category: "Fantasy",
-    year: 1937,
-    cover: "images/thehobbit.jpg",
-=======
     title: "Red Rising",
     author: "Pierce Brown",
     category: "Fiction",
     year: 2014,
     cover: "images/redrising.jpg",
->>>>>>> 73be762 (Adding more books, book details and booke covers)
     isFeatured: true,
     bookStatus: "Ongoing",
     summary: "Darrow is a young miner living on Mars who discovers that his society is built on lies. After losing someone he loves, he enters the ruling class to fight for a better future."
@@ -98,7 +77,7 @@ const booksData = [
     author: "Rebecca Yarros",
     category: "Fantasy",
     year: 2023,
-    cover: "images/fourthwing.jpg",
+    cover: "images/fourthwing.jpeg",
     isFeatured: true,
     bookStatus: "Ongoing",
     summary: "Violet Sorrengail is forced to enter a dangerous academy where riders train to bond with dragons. She must survive difficult challenges while discovering secrets about the kingdom."
@@ -216,7 +195,7 @@ const booksData = [
     author: "Sun Tzu",
     category: "Education",
     year: -500,
-    cover: "images/artofwar.jpg",
+    cover: "images/artofwar.avif",
     isFeatured: false,
     bookStatus: "Finished",
     summary: "This ancient book explains strategies for planning, leadership, and decision-making. Its lessons about preparation and understanding opponents can also be applied to everyday challenges."
