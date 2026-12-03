@@ -3,6 +3,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const emptyMsg = document.getElementById("empty-shelf-msg");
   const countText = document.getElementById("shelf-count");
   const tabButtons = document.querySelectorAll(".tab-btn");
+  const modal = document.getElementById("book-details-modal");
+  const detailsContent = document.getElementById("book-details-content");
+  const closeDetailsButton = document.getElementById("close-details");
 
   if (!shelfGrid || typeof booksData === "undefined") return;
 
@@ -60,6 +63,56 @@ document.addEventListener("DOMContentLoaded", () => {
     }).join("");
   };
 
+  const openBookDetails = (bookId) => {
+  const book = booksData.find((item) => item.id === Number(bookId));
+  if (!book) return;
+
+  const shelfItem = getShelfItems().find(
+    (item) => item.bookId === book.id
+  );
+
+  detailsContent.innerHTML = `
+    <div class="book-details-layout">
+      ${book.cover
+        ? `<img class="details-cover" src="${book.cover}" alt="${book.title} cover">`
+        : ""}
+
+      <div class="book-details-info">
+        <span class="book-category">${book.category || "Category not available"}</span>
+        <h2 id="details-title">${book.title || "Title not available"}</h2>
+        <p><strong>Author:</strong> ${book.author || "Author not available"}</p>
+        <p><strong>Category:</strong> ${book.category || "Category not available"}</p>
+        <p><strong>Publication Year:</strong> ${book.year ?? "Year not available"}</p>
+        <p><strong>Book Status:</strong> ${book.bookStatus || "Status not available"}</p>
+        <p><strong>Reading Status:</strong> ${shelfItem?.status || "Not saved"}</p>
+        <div class="details-summary">
+          <h3>Summary</h3>
+          <p>${book.summary || "No summary available for this title"}</p>
+        </div>
+      </div>
+    </div>
+  `;
+
+  modal.hidden = false;
+  document.body.classList.add("modal-open");
+  closeDetailsButton.focus();
+};
+
+const closeBookDetails = () => {
+  modal.hidden = true;
+  document.body.classList.remove("modal-open");
+};
+
+closeDetailsButton.addEventListener("click", closeBookDetails);
+
+modal.addEventListener("click", (event) => {
+  if (event.target === modal) closeBookDetails();
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !modal.hidden) closeBookDetails();
+});
+
   tabButtons.forEach((button) => {
     button.addEventListener("click", () => {
       tabButtons.forEach((tab) => tab.classList.remove("active"));
@@ -84,6 +137,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   shelfGrid.addEventListener("click", (event) => {
+    if (event.target.closest(".status-select")) return;
     const removeButton = event.target.closest(".btn-remove");
     if (removeButton) {
       const idToRemove = Number(removeButton.dataset.removeId);
@@ -95,7 +149,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const card = event.target.closest(".book-card");
     if (card) {
-      window.location.href = `app.html?bookId=${card.dataset.id}`;
+      openBookDetails(card.dataset.id);
     }
   });
 
