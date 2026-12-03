@@ -33,6 +33,23 @@
   <footer class="site-footer">
   <p>© 2026 BookVerse • Created by Shaira Operio & Shamriel Cariaga</p>
   </footer>
+
+  <div id="book-details-modal" class="book-modal" hidden>
+    <section class="book-modal-content" role="dialog" aria-modal="true" aria-labelledby="details-title">
+      <button type="button" id="close-details" class="details-close" aria-label="Close book details">Close</button>
+      <div id="book-details-content"></div>
+      <div class="details-save-section">
+        <h3>Save to My Bookshelf</h3>
+        <div class="details-status-buttons">
+          <button type="button" class="details-status-btn" data-save-status="Want to Read">Want to Read</button>
+          <button type="button" class="details-status-btn" data-save-status="Currently Reading">Currently Reading</button>
+          <button type="button" class="details-status-btn" data-save-status="Finished">Finished</button>
+        </div>
+        <p id="save-confirmation" class="save-confirmation" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+  
   <script src="script.js"></script>
   <script src="home.js"></script>
 </body>
