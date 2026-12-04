@@ -16,17 +16,6 @@ const booksData = [
   },
   {
     id: 2,
-    title: "Frankenstein",
-    author: "Mary Shelley",
-    category: "Horror",
-    year: 1818,
-    bookStatus: "Available",
-    cover: "images/Frankenstein.jpg",
-    isFeatured: true,
-    summary: "A young scientist creates a sapient creature in an unorthodox experiment, leading to tragic consequences."
-  },
-  {
-    id: 3,
     title: "The Little Prince",
     author: "Antoine de Saint-Exupéry",
     category: "Fiction",
