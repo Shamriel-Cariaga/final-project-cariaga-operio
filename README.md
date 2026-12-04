@@ -41,4 +41,4 @@ Book discovery and Bookshelf - Users can browse books by category, view book det
 
 ## Live Link
 <!-- Add your GitHub Pages link once deployed. -->
- https://operioshaira90-sketch.github.io/final-project-cariaga-operio/
+https://shamriel-cariaga.github.io/final-project-cariaga-operio/
